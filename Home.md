@@ -11,8 +11,8 @@
 ## Fakultet elektrotehnike i računarstva
 # Naziv projekta
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Tim: 2.2
+##### Gear Share
 
 ##### Nastavnik: Vlado Sruk
 
