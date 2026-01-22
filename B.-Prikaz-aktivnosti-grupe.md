@@ -124,14 +124,14 @@
 | Aktivnost | Autori | Ukupno sati |
 |-----------|--------|-------------|
 | **BACKEND** | | |
-| API endpoint - rezervacije |Leon Katić|7 |
-| API endpoint - oglasi |Leon Katić|10|
-| API endpoint - account |Leon Katić|20|
+| API endpoint - rezervacije |Leon Katić|9 |
+| API endpoint - oglasi |Leon Katić|12|
+| API endpoint - account |Leon Katić|25|
 | API endpoint - admin-panel | | |
-| Integracija s PostgreSQL bazom | | |
+| Integracija s PostgreSQL bazom |Leon Katić |7 |
 | Ispitivanje backenda | | |
-| OAuth2 | | |
-| Login logic | | |
+| OAuth2 |Leon Katić|10 |
+| Login logic |Leon Katić|2|
 | **STRIPE** | | |
 | API rute za Stripe | | |
 | Integracija Stripe-a | | |
@@ -148,7 +148,7 @@
 | Povezivanje s backendom | | |
 | Ispitivanje frontenda | | |
 | **BAZA** | | |
-| Izrada ERD dijagrama | | |
+| Izrada ERD dijagrama |Leon Katić|1 |
 | Setup Dockera za bazu | | |
 | **DEPLOY** | | |
 | Set up AWS EC2 instance | | |
