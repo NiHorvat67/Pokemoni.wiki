@@ -164,14 +164,14 @@
 | Sekvencijski dijagrami | | |
 | Opis ostalih zahtjeva | | |
 | Arhitektura i dizajn sustava | | |
-| Dijagram razreda | | |
+| Dijagram razreda | Leon Katić| 1|
 | Dijagram stanja | | |
 | Dijagram aktivnosti | | |
 | Dijagram komponenti | | |
 | Korištene tehnologije i alati | | |
 | Ispitivanje programskog rješenja | | |
 | Dijagram razmještaja | | |
-| Upute za puštanje u pogon | | |
+| Upute za puštanje u pogon | Nikola Horvat| 1 |
 | Dnevnik sastajanja | | |
 | Zaključak i budući rad | | |
 | Popis literature | | |
