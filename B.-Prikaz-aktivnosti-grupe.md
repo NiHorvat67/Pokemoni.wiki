@@ -124,9 +124,9 @@
 | Aktivnost | Autori | Ukupno sati |
 |-----------|--------|-------------|
 | **BACKEND** | | |
-| API endpoint - rezervacije | | |
-| API endpoint - oglasi | | |
-| API endpoint - account | | |
+| API endpoint - rezervacije |Leon Katić|7 |
+| API endpoint - oglasi |Leon Katić|10|
+| API endpoint - account |Leon Katić|20|
 | API endpoint - admin-panel | | |
 | Integracija s PostgreSQL bazom | | |
 | Ispitivanje backenda | | |
