@@ -1,25 +1,105 @@
-TO DO 
+# Dnevnik sastajanja
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
+## 1. sastanak
+**Datum:** 10. listopada 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- upoznavanje s projektnim zadatkom  
+- definiranje osnovne ideje i ciljeva GearShare platforme  
+- dogovor načina suradnje i komunikacije  
+**Donesene odluke:** osnovni plan projekta i komunikacija preko Discorda
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
+---
+
+## 2. sastanak
+**Datum:** 24. listopada 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- analiza funkcionalnih i nefunkcionalnih zahtjeva  
+- definiranje korisničkih uloga (klijent, trgovac, administrator)  
+**Donesene odluke:** potvrđene uloge i funkcionalni zahtjevi sustava
+
+---
+
+## 3. sastanak
+**Datum:** 7. studenog 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- specifikacija sustava i ključnih funkcionalnosti  
+- dogovor o opisu funkcionalnosti za frontend i backend  
+**Donesene odluke:** finalni opis funkcionalnosti
+
+---
+
+## 4. sastanak
+**Datum:** 14. studenog 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- definiranje arhitekture sustava  
+- podjela sustava na frontend, backend i bazu podataka  
+**Donesene odluke:** potvrđena slojevita arhitektura i podjela zadataka
+
+---
+
+## 5. sastanak
+**Datum:** 21. studenog 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- izrada dijagrama razreda  
+- planiranje strukture baze podataka i ključnih tablica  
+**Donesene odluke:** osnovni dijagram razreda i schema baze spremni
+
+---
+
+## 6. sastanak
+**Datum:** 5. prosinca 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- implementacija osnovnih funkcionalnosti   
+- provjera napretka i identificiranje problema  
+**Donesene odluke:** dogovor o prioritetima za prve funkcionalnosti
+
+---
+
+## 7. sastanak
+**Datum:** 12. prosinca 2025.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- završetak dokumentacije  
+- priprema za prvu predaju projekta  
+**Donesene odluke:** dokumentacija i osnovni build spremni za predaju
+
+---
+
+## 8. sastanak
+**Datum:** 9. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- pregled dosadašnjeg napretka projekta  
+- raspodjela zadataka za nastavak implementacije (frontend i backend)  
+**Donesene odluke:** zadaci raspodijeljeni i prioriteti postavljeni
+
+---
+
+## 9. sastanak
+**Datum:** 16. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- postavljanje aplikacije na poslužitelj (deployment)  
+- testiranje funkcionalnosti i ispravci bugova  
+**Donesene odluke:** deployment konfiguriran i testiran
+
+---
+
+## 10. sastanak
+**Datum:** 21. siječnja 2026.  
+**Prisustvovali:** svi članovi tima  
+**Teme sastanka:**
+- završna provjera implementacije  
+- priprema konačne predaje projekta  
+**Donesene odluke:** završne provjere implementacije, priprema dokumentacije i planiranje finalne predaje
+ 
+
 
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
