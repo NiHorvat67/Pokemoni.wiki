@@ -126,15 +126,16 @@
 | **BACKEND** | | |
 | API endpoint - rezervacije |Leon Katić|9 |
 | API endpoint - oglasi |Leon Katić|12|
-| API endpoint - account |Leon Katić|25|
-| API endpoint - admin-panel | | |
+| API endpoint - account |Leon Katić, Nikola Horvat|25, 5|
+| API endpoint - admin-panel | Nikola Horvat| 4|
+| API endpoint - miscellaneous | Nikola Horvat | 6|
 | Integracija s PostgreSQL bazom |Leon Katić |7 |
 | Ispitivanje backenda | | |
-| OAuth2 |Leon Katić|10 |
+| OAuth2 |Leon Katić, Nikola Horvat|10, 15|
 | Login logic |Leon Katić|2|
 | **STRIPE** | | |
-| API rute za Stripe | | |
-| Integracija Stripe-a | | |
+| API rute za Stripe | Nikola Horvat| 3 |
+| Integracija Stripe-a |Nikola Horvat | 8 |
 | **FRONTEND** | | |
 | Login page | | |
 | Account page | | |
@@ -148,13 +149,13 @@
 | Povezivanje s backendom | | |
 | Ispitivanje frontenda | | |
 | **BAZA** | | |
-| Izrada ERD dijagrama |Leon Katić|1 |
-| Setup Dockera za bazu | | |
+| Izrada ERD dijagrama |Leon Katić,Nikola Horvat|1,1 |
+| Setup Dockera za bazu | Nikola Horvat| 5|
 | **DEPLOY** | | |
-| Set up AWS EC2 instance | | |
-| Set up remote connection | | |
-| Config network settings | | |
-| Deployment and running the application | | |
+| Set up AWS EC2 instance | Nikola Horvat| 5|
+| Set up remote connection | Nikola Horvat| 2|
+| Config network settings | Nikola Horvat| 1|
+| Deployment and running the application |Nikola Horvat | 15|
 | **DOKUMENTACIJA** | | |
 | Opis projektnog zadatka | | |
 | Funkcionalni zahtjevi | | |
