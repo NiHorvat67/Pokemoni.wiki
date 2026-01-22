@@ -102,10 +102,21 @@
 
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
+| Tjedan | Plan | Angažirani članovi tima |
+|---:|---|---|
+| 1 | Formiranje tima i dogovor načina komunikacije. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 2 | Upoznavanje s dodijeljenom temom i podjela uloga. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 3 | Odabir tehnologija i organizacija repozitorija (GitHub) te način rada kroz zadatke. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 4 | Definiranje funkcionalnih i nefunkcionalnih zahtjeva te dionika. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 5 | Definiranje sustava i izrada osnovnog izgleda stranica te početak backenda. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 6 | Definiranje arhitekture sustava i izrada UML dijagrama. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 7 | Planiranje i izrada baze podataka te povezivanje backenda i baze. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 8 | Implementacija osnovnih funkcionalnosti (oglasi, pretraga/filteri, profili). | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 9 | Implementacija rezervacija, dorade funkcionalnosti i nastavak dokumentacije. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 10 | Postavljanje aplikacije na poslužitelj (AWS EC2), testiranje i ispravci grešaka. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+| 11 | Završne dorade, dovršavanje dokumentacije i priprema za konačnu predaju. | N.H., L.K., A.B., L.K., J.M., I.V., N.B. |
+
 
 # Tablica aktivnosti
 
@@ -151,8 +162,11 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Opis izazova
+Tijekom izrade projekta pojavili su se tehnički problemi, poput integracije vanjskih servisa (autentifikacija i plaćanja), postavljanja baze podataka i deploya aplikacije, kao i organizacijski izazovi poput koordinacije tima i praćenja napretka.
+
+## Rješenja
+Problemi su rješavani timskim radom, dodatnim istraživanjem, testiranjem i jasnom podjelom zadataka. Naučene lekcije uključuju važnost dobre komunikacije, planiranja zadataka i dokumentiranja postupaka, što je značajno olakšalo razvoj i dovršavanje projekta.
+
 
 
