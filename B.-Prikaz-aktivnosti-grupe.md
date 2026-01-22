@@ -120,46 +120,80 @@
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+| Aktivnost | Autori | Ukupno sati |
+|-----------|--------|-------------|
+| **BACKEND** | | |
+| API endpoint - rezervacije | | |
+| API endpoint - oglasi | | |
+| API endpoint - account | | |
+| API endpoint - admin-panel | | |
+| Integracija s PostgreSQL bazom | | |
+| Ispitivanje backenda | | |
+| OAuth2 | | |
+| Login logic | | |
+| **STRIPE** | | |
+| API rute za Stripe | | |
+| Integracija Stripe-a | | |
+| **FRONTEND** | | |
+| Login page | | |
+| Account page | | |
+| Home page | | |
+| Advertisement lists | | |
+| Reservation page | | |
+| Reservation logic | | |
+| Mock payment logic | | |
+| Navbar | | |
+| Interactive Map | | |
+| Povezivanje s backendom | | |
+| Ispitivanje frontenda | | |
+| **BAZA** | | |
+| Izrada ERD dijagrama | | |
+| Setup Dockera za bazu | | |
+| **DEPLOY** | | |
+| Set up AWS EC2 instance | | |
+| Set up remote connection | | |
+| Config network settings | | |
+| Deployment and running the application | | |
+| **DOKUMENTACIJA** | | |
+| Opis projektnog zadatka | | |
+| Funkcionalni zahtjevi | | |
+| Opis pojedinih obrazaca | | |
+| Dijagram obrazaca | | |
+| Sekvencijski dijagrami | | |
+| Opis ostalih zahtjeva | | |
+| Arhitektura i dizajn sustava | | |
+| Dijagram razreda | | |
+| Dijagram stanja | | |
+| Dijagram aktivnosti | | |
+| Dijagram komponenti | | |
+| Korištene tehnologije i alati | | |
+| Ispitivanje programskog rješenja | | |
+| Dijagram razmještaja | | |
+| Upute za puštanje u pogon | | |
+| Dnevnik sastajanja | | |
+| Zaključak i budući rad | | |
+| Popis literature | | |
 
 
 # Dijagram pregleda promjena 
 
+**Backend commits**<br>
 <img width="592" height="748" alt="Slika1" src="https://github.com/user-attachments/assets/d92791a4-1eb3-4730-8f6e-2b098a4f828b" /><br><br>
-
+**Frontend commits**<br>
 <img width="550" height="620" alt="Slika2" src="https://github.com/user-attachments/assets/1e2ced6a-28dc-4dc0-8492-a3c54fe58912" /><br><br>
+**Postgress commits**<br>
+<img width="544" height="499" alt="Slika3" src="https://github.com/user-attachments/assets/8e555beb-c971-44bb-be69-49dae14fd588" /><br><br>
 
-<img width="544" height="499" alt="Slika3" src="https://github.com/user-attachments/assets/8e555beb-c971-44bb-be69-49dae14fd588" />
+
+| Username | Ime i prezime |
+|----------|---------------|
+| NiHorvat67, NiHorvat | Nikola Horvat |
+| kukior123, katic123 | Leon Katić |
+| SigmaGrindset | Antonio Batarilović |
+| jakovMar | Jakov Marković |
+| LeonardKovac | Leonard Kovač |
+
 
 
 # Kjučni izazovi i rješenja
