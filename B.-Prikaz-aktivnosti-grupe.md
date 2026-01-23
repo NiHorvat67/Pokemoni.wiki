@@ -129,6 +129,7 @@
 | API endpoint - account |Leon Katić, Nikola Horvat|25, 5|
 | API endpoint - admin-panel | Nikola Horvat| 4|
 | API endpoint - miscellaneous | Nikola Horvat | 6|
+| API endpoint - Leaflet | Leonard Kovač| 10 |
 | Integracija s PostgreSQL bazom |Leon Katić |7 |
 | Ispitivanje backenda | | |
 | OAuth2 |Leon Katić, Nikola Horvat|10, 15|
@@ -139,13 +140,13 @@
 | **FRONTEND** | | |
 | Login page | Antonio Batarilović | 15 |
 | Account page | Antonio Batarilović | 7 |
-| Home page | Antonio Batarilović | 10 |
+| Home page | Antonio Batarilović, Leonard Kovač | 10, 1 |
 | Advertisement lists | Antonio Batarilović | 2 |
 | Reservation page | Antonio Batarilović | 6 |
 | Reservation logic | Antonio Batarilović | 3 |
 | Mock payment logic | Antonio Batarilović | 2 |
-| Navbar | | |
-| Interactive Map | | |
+| Navbar | Leonard Kovač | 5 |
+| Interactive Map | Leonard Kovač | 10 |
 | Povezivanje s backendom | Antonio Batarilović | 15 |
 | Ispitivanje frontenda | | |
 | **BAZA** | | |
@@ -175,6 +176,8 @@
 | Dnevnik sastajanja | | |
 | Zaključak i budući rad | | |
 | Popis literature | | |
+| **OSTALO** | | |
+| Izrada prezentacije| Leonard Kovač| 5 |
 
 
 # Dijagram pregleda promjena 
