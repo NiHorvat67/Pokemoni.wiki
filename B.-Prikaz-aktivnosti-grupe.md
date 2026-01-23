@@ -131,7 +131,7 @@
 | API endpoint - miscellaneous | Nikola Horvat | 6|
 | API endpoint - Leaflet | Leonard Kovač| 10 |
 | Integracija s PostgreSQL bazom |Leon Katić |7 |
-| Ispitivanje backenda | | |
+| Ispitivanje backenda | Jakov Marković, Leonard Kovač |12, 2 |
 | OAuth2 |Leon Katić, Nikola Horvat|10, 15|
 | Login logic |Leon Katić|2|
 | **STRIPE** | | |
@@ -140,15 +140,15 @@
 | **FRONTEND** | | |
 | Login page | Antonio Batarilović | 15 |
 | Account page | Antonio Batarilović | 7 |
-| Home page | Antonio Batarilović, Leonard Kovač | 10, 1 |
+| Home page | Antonio Batarilović | 10 |
 | Advertisement lists | Antonio Batarilović | 2 |
 | Reservation page | Antonio Batarilović | 6 |
 | Reservation logic | Antonio Batarilović | 3 |
 | Mock payment logic | Antonio Batarilović | 2 |
 | Navbar | Leonard Kovač | 5 |
 | Interactive Map | Leonard Kovač | 10 |
-| Povezivanje s backendom | Antonio Batarilović | 15 |
-| Ispitivanje frontenda | | |
+| Povezivanje s backendom | Antonio Batarilović, Leonard Kovač | 15, 2 |
+| Ispitivanje frontenda |Jakov Marković, Leonard Kovač |12, 2 |
 | **BAZA** | | |
 | Izrada ERD dijagrama |Leon Katić,Nikola Horvat|1,1 |
 | Setup Dockera za bazu | Nikola Horvat| 5|
@@ -159,25 +159,25 @@
 | Deployment and running the application |Nikola Horvat | 15|
 | **DOKUMENTACIJA** | | |
 | Opis projektnog zadatka |Igor Vuković |4|
-| Funkcionalni zahtjevi |Igor Vuković |4 |
-| Opis pojedinih obrazaca |Igor Vuković |2 |
-| Dijagram obrazaca | | |
-| Sekvencijski dijagrami | | |
+| Funkcionalni zahtjevi |Igor Vuković, Noa Bašić |4, 3 |
+| Opis pojedinih obrazaca |Igor Vuković, Noa Bašić, Jakov Marković |2, 1, 1 |
+| Dijagram obrazaca |Noa Bašić, Jakov Marković | 7, 7 |
+| Sekvencijski dijagrami |Noa Bašić | 6 |
 | Opis ostalih zahtjeva |Igor Vuković |2 |
 | Arhitektura i dizajn sustava |Igor Vuković |6 |
 | Dijagram razreda | Leon Katić| 1|
 | Dijagram stanja |Igor Vuković |5 |
 | Dijagram aktivnosti |Igor Vuković|5 |
 | Dijagram komponenata |Igor Vuković |5 |
-| Korištene tehnologije i alati | | |
-| Ispitivanje programskog rješenja | | |
+| Korištene tehnologije i alati |Noa Bašić | 6 |
+| Ispitivanje programskog rješenja |Jakov Marković |5|
 | Dijagram razmještaja |Igor Vuković |4 |
 | Upute za puštanje u pogon | Nikola Horvat| 1 |
-| Dnevnik sastajanja | | |
-| Zaključak i budući rad | | |
-| Popis literature | | |
+| Dnevnik sastajanja |Noa Bašić |4 |
+| Zaključak i budući rad |Noa Bašić |3 |
+| Popis literature |Noa Bašić |1 |
 | **OSTALO** | | |
-| Izrada prezentacije| Leonard Kovač| 5 |
+| Izrada prezentacije| Leonard Kovač| 6 |
 
 
 # Dijagram pregleda promjena 
