@@ -157,20 +157,20 @@
 | Config network settings | Nikola Horvat| 1|
 | Deployment and running the application |Nikola Horvat | 15|
 | **DOKUMENTACIJA** | | |
-| Opis projektnog zadatka | | |
-| Funkcionalni zahtjevi | | |
-| Opis pojedinih obrazaca | | |
+| Opis projektnog zadatka |Igor Vuković |2|
+| Funkcionalni zahtjevi |Igor Vuković |3 |
+| Opis pojedinih obrazaca |Igor Vuković |2 |
 | Dijagram obrazaca | | |
 | Sekvencijski dijagrami | | |
-| Opis ostalih zahtjeva | | |
-| Arhitektura i dizajn sustava | | |
+| Opis ostalih zahtjeva |Igor Vuković |2 |
+| Arhitektura i dizajn sustava |Igor Vuković |6 |
 | Dijagram razreda | Leon Katić| 1|
-| Dijagram stanja | | |
-| Dijagram aktivnosti | | |
-| Dijagram komponenti | | |
+| Dijagram stanja |Igor Vuković |5 |
+| Dijagram aktivnosti |Igor Vuković|5 |
+| Dijagram komponenata |Igor Vuković |5 |
 | Korištene tehnologije i alati | | |
 | Ispitivanje programskog rješenja | | |
-| Dijagram razmještaja | | |
+| Dijagram razmještaja |Igor Vuković |4 |
 | Upute za puštanje u pogon | Nikola Horvat| 1 |
 | Dnevnik sastajanja | | |
 | Zaključak i budući rad | | |
