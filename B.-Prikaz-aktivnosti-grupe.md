@@ -161,7 +161,7 @@
 | Opis projektnog zadatka |Igor Vuković |4|
 | Funkcionalni zahtjevi |Igor Vuković, Noa Bašić |4, 3 |
 | Opis pojedinih obrazaca |Igor Vuković, Noa Bašić, Jakov Marković |2, 1, 1 |
-| Dijagram obrazaca |Noa Bašić, Jakov Marković | 7, 7 |
+| Dijagram obrazaca |Noa Bašić, Jakov Marković | 8, 8 |
 | Sekvencijski dijagrami |Noa Bašić | 6 |
 | Opis ostalih zahtjeva |Igor Vuković |2 |
 | Arhitektura i dizajn sustava |Igor Vuković |6 |
