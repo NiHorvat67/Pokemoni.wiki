@@ -137,16 +137,16 @@
 | API rute za Stripe | Nikola Horvat| 3 |
 | Integracija Stripe-a |Nikola Horvat | 8 |
 | **FRONTEND** | | |
-| Login page | | |
-| Account page | | |
-| Home page | | |
-| Advertisement lists | | |
-| Reservation page | | |
-| Reservation logic | | |
-| Mock payment logic | | |
+| Login page | Antonio Batarilović | 15 |
+| Account page | Antonio Batarilović | 7 |
+| Home page | Antonio Batarilović | 10 |
+| Advertisement lists | Antonio Batarilović | 2 |
+| Reservation page | Antonio Batarilović | 6 |
+| Reservation logic | Antonio Batarilović | 3 |
+| Mock payment logic | Antonio Batarilović | 2 |
 | Navbar | | |
 | Interactive Map | | |
-| Povezivanje s backendom | | |
+| Povezivanje s backendom | Antonio Batarilović | 15 |
 | Ispitivanje frontenda | | |
 | **BAZA** | | |
 | Izrada ERD dijagrama |Leon Katić,Nikola Horvat|1,1 |
