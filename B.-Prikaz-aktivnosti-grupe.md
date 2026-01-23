@@ -157,8 +157,8 @@
 | Config network settings | Nikola Horvat| 1|
 | Deployment and running the application |Nikola Horvat | 15|
 | **DOKUMENTACIJA** | | |
-| Opis projektnog zadatka |Igor Vuković |2|
-| Funkcionalni zahtjevi |Igor Vuković |3 |
+| Opis projektnog zadatka |Igor Vuković |4|
+| Funkcionalni zahtjevi |Igor Vuković |4 |
 | Opis pojedinih obrazaca |Igor Vuković |2 |
 | Dijagram obrazaca | | |
 | Sekvencijski dijagrami | | |
